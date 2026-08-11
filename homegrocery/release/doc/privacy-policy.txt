@@ -1,0 +1,76 @@
+Home Grocery Privacy Policy
+Last updated: August 9, 2026
+
+1. Overview
+
+Home Grocery ("the App") is a local-first grocery, inventory, and expiration
+manager. No account is required. The developer does not operate an account,
+advertising or behavioral analytics service for the App. Google ML Kit does
+process limited diagnostics and usage metrics as described below.
+
+2. Data stored on your device
+
+The App stores grocery lists, inventory, quantities, storage locations,
+expiration dates, purchase history, item aliases, settings, reminder schedules,
+and locally cached barcode product names in its private on-device storage.
+Receipt and grocery images selected for scanning are processed on the device and
+are not uploaded by Home Grocery.
+
+You can delete the App's lists, inventory, and history using Settings > Delete
+all data. Uninstalling the App removes its private local storage according to
+the operating system's behavior.
+
+3. Barcode product lookup
+
+When you scan a barcode whose product name is not already cached, the App sends
+the barcode number over HTTPS to Open Food Facts (`world.openfoodfacts.org`) to
+retrieve a product name. Open Food Facts may receive ordinary network data such
+as your IP address. The App does not include your grocery list, inventory,
+receipt image, name, email address, advertising identifier, or account ID in
+that request. Returned product names are cached only on your device.
+
+Open Food Facts is an independent third-party service. Its own privacy terms
+apply to its processing.
+
+4. On-device ML Kit processing and metrics
+
+Receipt text, product images, and barcodes are recognized on the device. Google
+states that ML Kit does not send those feature inputs or recognized outputs to
+Google servers. ML Kit does collect device and app information, per-install
+identifiers, performance metrics, API configuration, input/output sizes,
+feature versions, event types, and error codes for diagnostics and usage
+analytics. Google states that these metrics are encrypted in transit and are
+not transferred to third parties.
+
+5. Camera, photos, and notifications
+
+Camera access is used only when you choose to scan a receipt or barcode. Photo
+access is used only when you choose an existing image. Notification permission
+is used for local expiration and shopping reminders. These permissions can be
+changed in your device settings.
+
+6. Data sharing and sale
+
+The developer does not sell personal data and does not share App data for
+advertising, profiling, or analytics. The limited barcode lookup described
+above is initiated by the user to provide the requested product-name feature.
+
+7. Children
+
+The App is a general household utility and is not designed or directed toward
+children. The developer does not knowingly collect personal information from children.
+
+8. Security and retention
+
+Local data remains on your device until you delete it or uninstall the App.
+Barcode lookups use HTTPS. No method of storage or transmission is guaranteed
+to be completely secure.
+
+9. Changes
+
+This policy may be updated when App features or legal requirements change. The
+updated date will be shown at the top of this policy.
+
+10. Contact
+
+For privacy questions, contact: museholis@gmail.com
